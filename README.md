@@ -41,6 +41,13 @@
 <p>Outputnya:</p>
 <img width="932" height="962" alt="pt8" src="https://github.com/user-attachments/assets/8c9a07b3-89eb-42de-a47a-0011e1fda21c" />
 
+
+# TUGAS
+<p>Codenya:</p>
+<img width="1464" height="2496" alt="tugas1 2" src="https://github.com/user-attachments/assets/43a35c30-8130-4268-bd6e-517405ba96f2" />
+<p>Outputnya:</p>
+<img width="537" height="526" alt="tugas1" src="https://github.com/user-attachments/assets/92c449ed-bfbe-4a6c-91a1-9433586a6fd7" />
+
 # FINISH
 
 
