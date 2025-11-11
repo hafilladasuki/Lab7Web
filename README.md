@@ -1,4 +1,4 @@
-<img width="958" height="596" alt="pt3 2" src="https://github.com/user-attachments/assets/5b3df310-5a0c-4224-ac11-87d630d16b00" /># Lab7Web
+# LAB7WEB
 
 # 1. Variable PHP 
 <p>Codenya:</p>
